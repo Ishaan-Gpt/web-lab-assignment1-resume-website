@@ -1,34 +1,121 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home | Ishaan Gupta</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="site"><h1>Ishaan Gupta</h1><p>B.E. Computer Science &middot; Bangalore Institute of Technology</p></header>
-<nav class="main">
-<a href="index.html" class="active">Home</a>
-<a href="resume.html" class="">Resume</a>
-<a href="biodata.html" class="">Bio-Data</a>
-<a href="contact.html" class="">Contact</a>
-</nav><main>
-<section class="card hero"><h2>Welcome</h2>
-<p class="big">I am <strong>Ishaan Gupta</strong>, a 5th semester B.E. Computer Science student at
-Bangalore Institute of Technology (USN: 1BI24CS080), CGPA 9.0/10.</p>
-<p>9x hackathon winner. Incoming Software Engineering Intern at Fidelity Investments (June&ndash;July 2027).
-Previously a Software Developer at Aadivisuals (Dec 2025 &ndash; Mar 2026), building AI pipelines and REST APIs.</p>
-<p><button class="btn" id="toggleContact">Show / Hide Contact Details</button></p>
-<div id="contactDetails" style="display:none">
-<p>Email: ishaangupta011205@gmail.com<br>Phone: +91 7019333409<br>
-LinkedIn: linkedin.com/in/ishaan-gpt<br>GitHub: github.com/Ishaan-Gpt</p></div></section>
-<section class="card"><h2>Explore</h2>
-<div class="tabs"><button class="on" data-tab="t1">About</button><button data-tab="t2">Projects</button><button data-tab="t3">Skills</button></div>
-<div class="tab-pane on" id="t1"><p>I build AI products end to end: local-first captioning, agentic video editing,
-and an AI learning platform. I enjoy hackathons, open source, and shipping working software fast.</p></div>
-<div class="tab-pane" id="t2"><ul>
-<li><strong>CaptionsEasy</strong> &ndash; local-first, open-source AI captioning (Whisper + Remotion).</li>
-<li><strong>EditEasy</strong> &ndash; AI video editor directed by your own AI via MCP.</li>
-<li><strong>OPED</strong> &ndash; outcome-based AI learning platform for NCERT Classes 4&ndash;10.</li></ul></div>
-<div class="tab-pane" id="t3"><p>
-<span class="badge">Java</span><span class="badge">Python</span><span class="badge">C</span>
-<span class="badge">HTML/CSS/JS</span><span class="badge">React</span><span class="badge">Next.js</span>
-<span class="badge">TypeScript</span><span class="badge">Node.js</span><span class="badge">FastAPI</span>
-<span class="badge">Docker</span><span class="badge">AWS</span><span class="badge">SQL</span></p></div></section>
-</main><footer class="site">Ishaan Gupta &middot; 1BI24CS080 &middot; Web Lab Programming Assignment 1 &middot; Hosted on GitHub Pages</footer>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishaan Gupta — Resume</title>
+<meta name="description" content="Resume of Ishaan Gupta, B.E. Computer Science, Bangalore Institute of Technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="index.html">Ishaan Gupta</a>
+  <div class="links">
+    <a href="index.html" class="active">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </div>
+</nav>
+
+<main>
+  <header class="fade">
+    <h1>Ishaan Gupta</h1>
+    <p class="subtitle">B.E. Computer Science, Bangalore Institute of Technology &nbsp;·&nbsp; <strong>9x Hackathon Winner</strong></p>
+    <div class="contact">
+      <span>USN 1BI24CS080</span>
+      <a href="mailto:ishaangupta011205@gmail.com">ishaangupta011205@gmail.com</a>
+      <a href="tel:+917019333409">+91 7019333409</a>
+      <a href="https://www.linkedin.com/in/ishaan-gpt/" target="_blank" rel="noopener">linkedin.com/in/ishaan-gpt</a>
+      <a href="https://github.com/Ishaan-Gpt" target="_blank" rel="noopener">github.com/Ishaan-Gpt</a>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="resume.pdf" download>Download Resume (PDF)</a>
+      <button class="btn ghost" id="printBtn" type="button">Print this page</button>
+    </div>
+  </header>
+
+  <section class="fade">
+    <h2>Education</h2>
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Bangalore Institute of Technology</h3>
+        <span class="when">2024 – 2028</span>
+      </div>
+      <p class="where">B.E. Computer Science and Engineering, Bangalore</p>
+      <p>CGPA 9.0 / 10. Currently in the 5th semester.</p>
+    </article>
+  </section>
+
+  <section class="fade">
+    <h2>Experience</h2>
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Fidelity Investments — Software Engineering Intern</h3>
+        <span class="when">June – July 2027</span>
+      </div>
+      <p class="where">Upcoming internship, ₹40,000 / month</p>
+      <p>Secured through the Fidelity Investments Hackathon 2026, where our team placed first nationally.</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Aadivisuals — Software Developer</h3>
+        <span class="when">Dec 2025 – Mar 2026</span>
+      </div>
+      <p>Built AI pipelines and REST APIs on Node.js, deployed on AWS and DigitalOcean, including the production authentication module.</p>
+    </article>
+  </section>
+
+  <section class="fade">
+    <h2>Achievements</h2>
+    <ul class="plain">
+      <li><span>Configure 2026 — Grand Winner, first place (team EliteCoders, project Golden Hour)</span><span class="note">₹1,00,000</span></li>
+      <li><span>Fidelity Investments Hackathon 2026 — first place, national</span><span class="note">2026</span></li>
+      <li><span>Hack-Aventus 24-hour hackathon — first place</span><span class="note">₹1,00,000</span></li>
+      <li><span>9x hackathon winner overall, including 3 international wins</span><span class="note"></span></li>
+      <li><span>Google Maps Platform Community Favorite</span><span class="note">2025</span></li>
+    </ul>
+  </section>
+
+  <section class="fade">
+    <h2>Projects</h2>
+    <article class="entry">
+      <div class="entry-head"><h3>CaptionsEasy</h3></div>
+      <p>Local-first, open-source AI captioning tool. Speech is transcribed on-device, styled, and rendered into captioned video with a single install command.</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head"><h3>EditEasy</h3></div>
+      <p>An AI video editor your own AI directs, built with a team. Automated captions, animated text, b-roll and motion graphics through an MCP interface.</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head"><h3>OPED</h3></div>
+      <p>Outcome-based AI learning platform for NCERT Classes 4–10. The AI teaches, the student recites aloud, and the system verifies understanding before moving on.</p>
+    </article>
+  </section>
+
+  <section class="fade">
+    <h2>Skills</h2>
+    <p class="skills">
+      <span>Java</span> <i>·</i> <span>Python</span> <i>·</i> <span>C</span> <i>·</i> <span>JavaScript</span> <i>·</i> <span>TypeScript</span> <i>·</i> <span>React</span> <i>·</i> <span>Next.js</span> <i>·</i> <span>Node.js</span> <i>·</i> <span>HTML / CSS</span> <i>·</i> <span>SQL</span> <i>·</i> <span>Git &amp; GitHub</span> <i>·</i> <span>REST APIs</span> <i>·</i> <span>Docker</span> <i>·</i> <span>AWS</span>
+    </p>
+  </section>
+
+  <section class="fade">
+    <h2>Resume PDF</h2>
+    <div class="pdf-frame">
+      <iframe src="resume.pdf" title="Ishaan Gupta resume PDF"></iframe>
+    </div>
+    <p style="margin-top:14px;font-size:13.5px;color:var(--muted)">If the preview does not load, <a href="resume.pdf" target="_blank" rel="noopener" style="border-bottom:1px solid var(--rule)">open the resume PDF in a new tab</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <span>Ishaan Gupta · 1BI24CS080 · 5th Semester CSE, BIT Bangalore</span>
+  <span class="noprint">Web Lab Programming Assignment 1</span>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

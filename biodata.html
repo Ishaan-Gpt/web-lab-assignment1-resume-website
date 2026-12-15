@@ -1,29 +1,91 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bio-Data | Ishaan Gupta</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="site"><h1>Ishaan Gupta</h1><p>B.E. Computer Science &middot; Bangalore Institute of Technology</p></header>
-<nav class="main">
-<a href="index.html" class="">Home</a>
-<a href="resume.html" class="">Resume</a>
-<a href="biodata.html" class="active">Bio-Data</a>
-<a href="contact.html" class="">Contact</a>
-</nav><main>
-<section class="card"><h2>Bio-Data</h2>
-<table>
-<tr><th>Full Name</th><td>Ishaan Gupta</td></tr>
-<tr><th>USN</th><td>1BI24CS080</td></tr>
-<tr><th>Date of Birth</th><td>1 December 2005</td></tr>
-<tr><th>Semester / Section</th><td>5th Semester, B Section</td></tr>
-<tr><th>Branch</th><td>Computer Science and Engineering</td></tr>
-<tr><th>College</th><td>Bangalore Institute of Technology, Bengaluru</td></tr>
-<tr><th>Course Duration</th><td>2024 &ndash; 2028</td></tr>
-<tr><th>CGPA</th><td>9.0 / 10</td></tr>
-<tr><th>Email</th><td>ishaangupta011205@gmail.com</td></tr>
-<tr><th>Phone</th><td>+91 7019333409</td></tr>
-<tr><th>Languages Known</th><td>English, Hindi</td></tr>
-<tr><th>Hobbies</th><td>Hackathons, open source, building AI products, playing the bansuri</td></tr>
-<tr><th>Career Objective</th><td>To build useful AI software products and grow as a software engineer
-through internships, open source, and hackathons.</td></tr>
-</table>
-<p><button class="btn" onclick="window.print()">Print Bio-Data</button></p></section></main><footer class="site">Ishaan Gupta &middot; 1BI24CS080 &middot; Web Lab Programming Assignment 1 &middot; Hosted on GitHub Pages</footer>
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishaan Gupta — Bio-data</title>
+<meta name="description" content="Bio-data of Ishaan Gupta, B.E. Computer Science, Bangalore Institute of Technology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="index.html">Ishaan Gupta</a>
+  <div class="links">
+    <a href="index.html">Resume</a>
+    <a href="biodata.html" class="active">Bio-data</a>
+  </div>
+</nav>
+
+<main>
+  <header class="fade">
+    <h1>Bio-data</h1>
+    <p class="subtitle">Ishaan Gupta &nbsp;·&nbsp; 5th Semester, Computer Science and Engineering</p>
+    <div class="actions">
+      <a class="btn primary" href="resume.pdf" download>Download Resume (PDF)</a>
+      <button class="btn ghost" id="printBtn" type="button">Print Bio-data</button>
+    </div>
+  </header>
+
+  <section class="fade">
+    <h2>Personal Details</h2>
+    <table>
+      <tr><th scope="row">Name</th><td>Ishaan Gupta</td></tr>
+      <tr><th scope="row">USN</th><td>1BI24CS080</td></tr>
+      <tr><th scope="row">Date of Birth</th><td>1 December 2005</td></tr>
+      <tr><th scope="row">Branch</th><td>Computer Science and Engineering</td></tr>
+      <tr><th scope="row">Semester</th><td>5th Semester</td></tr>
+      <tr><th scope="row">College</th><td>Bangalore Institute of Technology, Bangalore</td></tr>
+      <tr><th scope="row">Email</th><td><a href="mailto:ishaangupta011205@gmail.com">ishaangupta011205@gmail.com</a></td></tr>
+      <tr><th scope="row">Phone</th><td><a href="tel:+917019333409">+91 7019333409</a></td></tr>
+      <tr><th scope="row">LinkedIn</th><td><a href="https://www.linkedin.com/in/ishaan-gpt/" target="_blank" rel="noopener">linkedin.com/in/ishaan-gpt</a></td></tr>
+      <tr><th scope="row">GitHub</th><td><a href="https://github.com/Ishaan-Gpt" target="_blank" rel="noopener">github.com/Ishaan-Gpt</a></td></tr>
+    </table>
+  </section>
+
+  <section class="fade">
+    <h2>Educational Qualifications</h2>
+    <table class="edu">
+      <thead>
+        <tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Score</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>B.E. Computer Science</td><td>Bangalore Institute of Technology</td><td>2024 – 2028</td><td>CGPA 9.0 / 10</td></tr>
+        <tr><td>Intermediate (Class XII)</td><td>St. Xavier's, Bokaro</td><td>—</td><td>93.75%</td></tr>
+        <tr><td>Matriculation (Class X)</td><td>—</td><td>—</td><td>97.60% (District Topper)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="fade">
+    <h2>Technical Skills</h2>
+    <table>
+      <tr><th scope="row">Languages</th><td>Java, Python, C, JavaScript, TypeScript, SQL</td></tr>
+      <tr><th scope="row">Web</th><td>HTML, CSS, React, Next.js, Node.js, REST APIs</td></tr>
+      <tr><th scope="row">Tools</th><td>Git, GitHub, Docker, AWS, DigitalOcean</td></tr>
+    </table>
+  </section>
+
+  <section class="fade">
+    <h2>Achievements</h2>
+    <ul class="plain">
+      <li><span>9x hackathon winner, including 3 international wins</span><span class="note"></span></li>
+      <li><span>Configure 2026 — Grand Winner, first place</span><span class="note">₹1,00,000</span></li>
+      <li><span>Fidelity Investments Hackathon 2026 — first place, national</span><span class="note">2026</span></li>
+      <li><span>Hack-Aventus — first place</span><span class="note">₹1,00,000</span></li>
+      <li><span>President, Student Council (Class XII)</span><span class="note"></span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <span>Ishaan Gupta · 1BI24CS080 · 5th Semester CSE, BIT Bangalore</span>
+  <span class="noprint">Web Lab Programming Assignment 1</span>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
